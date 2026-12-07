@@ -17,7 +17,7 @@
 
 ## About me
 
-I'm an **AI Engineer** and final-year **B.Sc. Artificial Intelligence** student at the Arab Open University (Cairo, Egypt), currently an **AI Engineer Intern at DevOra**.
+I'm an **AI Engineer** and final-year **B.Sc. Artificial Intelligence** student at the Arab Open University (Cairo, Egypt).
 
 I build complete, production-style AI products, not just notebooks:
 
