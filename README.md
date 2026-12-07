@@ -87,10 +87,6 @@ I build complete, production-style AI products, not just notebooks:
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=marwan55hatem&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" alt="Contribution graph" width="100%" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marwan55hatem/marwan55hatem/output/github-contribution-grid-snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/marwan55hatem/marwan55hatem/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
