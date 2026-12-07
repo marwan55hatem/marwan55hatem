@@ -8,7 +8,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/marwan-hatem/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://marwan55hatem.github.io/My-portofolio/"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=astro&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://marwan55hatem.github.io/My-portofolio/"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:marwan55hatem@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=marwan55hatem&style=for-the-badge&color=1e3a8a&label=Profile+views" alt="Profile views" />
 </p>
@@ -74,7 +74,7 @@ I build complete, production-style AI products, not just notebooks:
 
 <p align="center">
   <img src="https://img.shields.io/badge/LLM_Agents-111827?style=flat-square&logo=openai&logoColor=white" alt="LLM agents" />
-  <img src="https://img.shields.io/badge/RAG-111827?style=flat-square&logo=databricks&logoColor=white" alt="RAG" />
+  <img src="https://img.shields.io/badge/RAG_Systems-111827?style=flat-square" alt="RAG" />
   <img src="https://img.shields.io/badge/Hugging_Face-111827?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
   <img src="https://img.shields.io/badge/YOLO-111827?style=flat-square&logo=yolo&logoColor=white" alt="YOLO" />
   <img src="https://img.shields.io/badge/MLflow-111827?style=flat-square&logo=mlflow&logoColor=0194E2" alt="MLflow" />
